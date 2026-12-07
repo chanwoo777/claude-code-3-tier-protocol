@@ -47,7 +47,7 @@ Then set your session model to **Sonnet 5.5** in the model picker. Claude Code c
 
 ```powershell
 # Windows PowerShell
-Copy-Item -Recurse skills	hree-tier-protocol "$HOME\.claude\skills\"
+Copy-Item -Recurse skills/three-tier-protocol "$HOME\.claude\skills\"
 ```
 
 ```bash
