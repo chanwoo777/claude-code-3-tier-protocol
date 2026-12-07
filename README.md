@@ -41,6 +41,22 @@ Then set your session model to **Sonnet 5.5** in the model picker. Claude Code c
 4. **Unstuck.** Two failures in a row means stop patching, ask Opus to question the root assumption, then try a different approach.
 5. **Review.** Before calling a non-trivial task done, Haiku runs the checks and Opus audits for regressions, edge cases, and whether the fix was actually verified.
 
+## Install as a skill (alternative to CLAUDE.md)
+
+`CLAUDE.md` is always on. If you would rather have Claude load the protocol only when a task is complex, install it as a skill instead:
+
+```powershell
+# Windows PowerShell
+Copy-Item -Recurse skills	hree-tier-protocol "$HOME\.claude\skills\"
+```
+
+```bash
+# macOS / Linux
+cp -r skills/three-tier-protocol ~/.claude/skills/
+```
+
+Claude then picks it up automatically on non-trivial tasks. Use one or the other, not both.
+
 ## Use it in normal chat (claude.ai / desktop app)
 
 `CLAUDE.md` only applies to Claude Code. For regular chat, paste [`chat-preferences.md`](chat-preferences.md) into **Settings → Profile → personal preferences** (all chats) or a **Project's instructions** (one area of work). Chat cannot spawn subagents or switch models, so this version keeps the triage, plan, execute and review phases and drops the model tiers. Pick Opus 5.5 in the model picker yourself for artifacts and hard problems.
