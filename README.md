@@ -61,6 +61,8 @@ Claude then picks it up automatically on non-trivial tasks. Use one or the other
 
 `CLAUDE.md` only applies to Claude Code. For regular chat, paste [`chat-preferences.md`](chat-preferences.md) into **Settings → Profile → personal preferences** (all chats) or a **Project's instructions** (one area of work). Chat cannot spawn subagents or switch models, so this version keeps the triage, plan, execute and review phases and drops the model tiers. Pick Opus 5.5 in the model picker yourself for artifacts and hard problems.
 
+Prefer a skill? Upload [`three-tier-protocol-chat.zip`](three-tier-protocol-chat.zip) in **Settings → Capabilities → Skills** and chat will load it automatically on non-trivial requests (source: `skills/three-tier-protocol-chat/SKILL.md`).
+
 ## Customize
 
 - Change the model names if you use different versions.
